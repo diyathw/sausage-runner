@@ -1,0 +1,19 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Export artifacts
+/export/
+/build/
+*.apk
+*.aab
+*.exe
+*.x86_64
+*.pck
+*.zip
+
+# IDE and OS files
+.vscode/settings.json
+.idea/
+.DS_Store
+*.swp
